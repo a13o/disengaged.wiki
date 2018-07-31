@@ -1,4 +1,4 @@
-This is a place to collect thoughts that exist somewhere between websites being intentionally addictive and this plugin completely blocking things.
+This is a place to collect thoughts that exist somewhere between websites being intentionally addictive and this plugin completely blocking things. If you're a web designer looking to do right by this plugin, consider these ideas. If I see them in the wild I won't block them.
 
 ### Replace karma/vote/like counts with their magnitude
 Instead of showing `42,983 likes` show `5★ likes`. Don't even bother showing numbers that aren't at least `2★`.
